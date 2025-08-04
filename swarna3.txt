@@ -1,0 +1,4 @@
+Name:Swarna
+College name:Aditya degree college
+Course:bsc(computers)
+Roll no:37
