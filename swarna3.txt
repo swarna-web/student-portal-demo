@@ -1,4 +1,7 @@
 Name:Swarna
 College name:Aditya degree college
 Course:bsc(computers)
+
 Roll no:37
+Suc code:2367250008
+ph no:9014483943
